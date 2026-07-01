@@ -1,0 +1,29 @@
+[
+  {
+    "id": "b3f1a2c4-1111-4a2b-9c3d-1a2b3c4d5e6f",
+    "title": "Set up project repository",
+    "description": "Initialize git, add README, and configure linting.",
+    "status": "completed",
+    "priority": "high",
+    "createdAt": "2026-05-01T09:00:00.000Z",
+    "updatedAt": "2026-05-01T09:30:00.000Z"
+  },
+  {
+    "id": "c4f2b3d5-2222-4b3c-8d4e-2b3c4d5e6f7a",
+    "title": "Design database schema",
+    "description": "Draft the entity relationship diagram for the core tables.",
+    "status": "in-progress",
+    "priority": "medium",
+    "createdAt": "2026-05-02T10:15:00.000Z",
+    "updatedAt": "2026-05-03T14:00:00.000Z"
+  },
+  {
+    "id": "d5f3c4e6-3333-4c4d-7e5f-3c4d5e6f7a8b",
+    "title": "Write API documentation",
+    "description": "Document all endpoints with example requests and responses.",
+    "status": "pending",
+    "priority": "low",
+    "createdAt": "2026-05-04T08:45:00.000Z",
+    "updatedAt": "2026-05-04T08:45:00.000Z"
+  }
+]
